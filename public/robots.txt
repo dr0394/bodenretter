@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://diebodenretter.de/sitemap.xml
